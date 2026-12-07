@@ -147,13 +147,17 @@ export function ProjectStarter() {
                   aria-live="polite"
                 >
                   {turns.length === 0 && (
-                    <MessageScrollerItem>
-                      <div className="starter-intro">
-                        <p>
-                          Hi, I am the HATCAP AI. Pick a starting idea or describe
-                          your own. I can help with pages, mood, structure, and
-                          next steps.
-                        </p>
+                    <MessageScrollerItem scrollAnchor>
+                      <Message align="start">
+                        <MessageContent>
+                          <span className="starter-message-label">HATCAP AI</span>
+                          <Bubble variant="secondary">
+                            <BubbleContent className="starter-bubble">
+                              Hi, I am the HATCAP AI. Pick a starting idea or
+                              describe your own. I can help with pages, mood,
+                              structure, and next steps.
+                            </BubbleContent>
+                          </Bubble>
                         <ul className="starter-chips" aria-label="Starter ideas">
                           {STARTER_IDEAS.map((idea) => (
                             <li key={idea}>
@@ -168,7 +172,8 @@ export function ProjectStarter() {
                             </li>
                           ))}
                         </ul>
-                      </div>
+                        </MessageContent>
+                      </Message>
                     </MessageScrollerItem>
                   )}
                   {turns.map((turn, i) => (
