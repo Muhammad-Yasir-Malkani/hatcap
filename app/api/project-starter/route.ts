@@ -51,7 +51,7 @@ export async function POST(request: Request) {
   } catch (error) {
     console.error('AI chat generation failed:', error)
     return Response.json(
-      { error: 'The demo could not reply right now. Please try again.' },
+      { error: 'Our assistant is taking a short break. Send your idea again in a moment and it will pick up from there.' },
       { status: 503 },
     )
   }
