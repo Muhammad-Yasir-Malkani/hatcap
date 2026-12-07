@@ -2434,6 +2434,26 @@ button {
   filter: grayscale(1) contrast(1.08);
 }
 
+.reference-hero-photo .hero-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1.2s ease;
+}
+
+.reference-hero-photo .hero-slide[data-active="true"] {
+  opacity: 1;
+}
+
+.reference-hero-photo .hero-slide-wordmark {
+  width: min(88vw, 1100px);
+  height: auto;
+  aspect-ratio: 2948 / 670;
+  object-fit: contain;
+  filter: grayscale(1) invert(1) contrast(1.1);
+  opacity: 0.5;
+}
+
 .reference-hero-content {
   position: relative;
   z-index: 1;
@@ -2587,6 +2607,10 @@ button {
 
   .reference-hero-content {
     margin-top: 105px;
+  }
+
+  .reference-hero-photo .hero-slide-wordmark {
+    width: 96vw;
   }
 
   .reference-hero h1 {
